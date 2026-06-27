@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AccountabilityAgent</string>
+    <string name="accessibility_service_description">Monitors app usage to enforce accountability commitments and block distractions.</string>
+</resources>
